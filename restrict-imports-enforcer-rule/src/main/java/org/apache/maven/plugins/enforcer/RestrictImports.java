@@ -66,6 +66,11 @@ public class RestrictImports extends AbstractEnforcerRule implements BannedImpor
     private boolean parallel = true;
     private boolean parseFullCompilationUnit = false;
 
+    public RestrictImports() {
+        // Should not happen
+        this.project = null;
+    }
+
     @Inject
     public RestrictImports(MavenProject mavenProject) {
         this.mavenProject = Objects.requireNonNull(mavenProject);

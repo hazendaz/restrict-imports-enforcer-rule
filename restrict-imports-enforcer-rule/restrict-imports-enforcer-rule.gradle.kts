@@ -6,6 +6,7 @@ description = "Restrict Imports Enforcer Rule"
 
 dependencies {
     implementation(projects.restrictImportsEnforcerRuleCore)
+    implementation(libs.javax.inject)
     implementation(libs.slf4j)
 
     compileOnly(libs.maven.core)
